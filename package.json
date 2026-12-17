@@ -1,0 +1,11 @@
+{
+  "name": "bittensor-sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/scenarios.mjs",
+    "sweep": "node src/sweep.mjs",
+    "fuzz": "node src/fuzz.mjs"
+  }
+}
